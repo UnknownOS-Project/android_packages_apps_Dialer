@@ -17,5 +17,7 @@
 <resources>
   <!-- Official label of the phone app, as seen in "Manage Applications"
        and other settings UIs. -->
+  <!-- UnknownOS: own name, so no library or overlay translation replaces it -->
+  <string name="u_phoneAppLabel" translatable="false">U Phone</string>
   <string name="phoneAppLabel" product="default" translatable="false">U Phone</string>
 </resources>

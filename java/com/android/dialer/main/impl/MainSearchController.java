@@ -224,7 +224,7 @@ public class MainSearchController implements SearchBarListener {
     fab.show();
     toolbar.slideDown(animate, fragmentContainer);
     toolbar.transferQueryFromDialpad(dialpadFragment.getQuery());
-    activity.setTitle(R.string.main_activity_label);
+    activity.setTitle(R.string.u_main_activity_label);
 
     dialpadFragment.setAnimate(animate);
     dialpadFragment.slideDown(
